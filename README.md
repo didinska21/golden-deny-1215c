@@ -13,3 +13,12 @@ stuffing forms a halo and crown, drifts across the floor, and clings to
 his ears and nose. One paw crosses over the other, pinning a scrap of
 torn fabric. His eyes are half-lidded and slid sideways, one brow
 raised, mouth curled into a smirk: it was like that when he sat down.
+
+## Running it
+
+`python3 main.py` draws the cartoon from scratch with Pillow at double
+resolution and downscales it to a deterministic 1024×1024 PNG at
+`/output/entry.png`. Every stuffing tuft is generated from a fixed seed
+as overlapping wobbly lobes with loose fibre strokes, so the fluff
+reads as torn cushion filling rather than clean cartoon clouds, and
+the output bytes are identical on every run.
